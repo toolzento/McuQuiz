@@ -1,0 +1,6 @@
+{
+  "name": "CineQuiz",
+  "description": "A competitive movie trivia gaming platform with 5 quiz modes, live 1v1 multiplayer, tournaments, rewards, community quizzes, and admin tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
